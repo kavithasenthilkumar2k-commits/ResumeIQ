@@ -1,0 +1,62 @@
+services:
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: resumeiq
+      POSTGRES_DB: resumeiq
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in your .env}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U resumeiq -d resumeiq"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      RESUMEIQ_DATABASE_URL: postgresql://resumeiq:${POSTGRES_PASSWORD}@postgres:5432/resumeiq
+      RESUMEIQ_DATA_DIR: /app/data
+      RESUMEIQ_MAX_UPLOAD_MB: ${RESUMEIQ_MAX_UPLOAD_MB:-12}
+      RESUMEIQ_OCR_ENABLED: ${RESUMEIQ_OCR_ENABLED:-true}
+      RESUMEIQ_OCR_LANG: ${RESUMEIQ_OCR_LANG:-eng}
+      RESUMEIQ_REQUIRE_MALWARE_SCAN: ${RESUMEIQ_REQUIRE_MALWARE_SCAN:-false}
+      RESUMEIQ_PUBLIC_ORIGIN: ${RESUMEIQ_PUBLIC_ORIGIN:-http://127.0.0.1:8000}
+      RESUMEIQ_COOKIE_SECURE: ${RESUMEIQ_COOKIE_SECURE:-false}
+      RESUMEIQ_SMTP_HOST: ${RESUMEIQ_SMTP_HOST:-}
+      RESUMEIQ_SMTP_PORT: ${RESUMEIQ_SMTP_PORT:-587}
+      RESUMEIQ_SMTP_USER: ${RESUMEIQ_SMTP_USER:-}
+      RESUMEIQ_SMTP_PASSWORD: ${RESUMEIQ_SMTP_PASSWORD:-}
+      RESUMEIQ_SMTP_FROM: ${RESUMEIQ_SMTP_FROM:-}
+      RESUMEIQ_AI_API_KEY: ${RESUMEIQ_AI_API_KEY:-}
+      RESUMEIQ_AI_MODEL: ${RESUMEIQ_AI_MODEL:-}
+      RESUMEIQ_AI_BASE_URL: ${RESUMEIQ_AI_BASE_URL:-https://api.openai.com/v1}
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health', timeout=5).close()"]
+      interval: 15s
+      timeout: 6s
+      retries: 5
+    volumes:
+      - app_data:/app/data
+      - clamav_signatures:/var/lib/clamav:ro
+  clamav-update:
+    profiles: ["scanner"]
+    build: .
+    user: "0"
+    entrypoint: ["/bin/sh", "-c", "chown -R clamav:clamav /var/lib/clamav && freshclam --stdout"]
+    volumes:
+      - clamav_signatures:/var/lib/clamav
+volumes:
+  postgres_data:
+  app_data:
+  clamav_signatures:

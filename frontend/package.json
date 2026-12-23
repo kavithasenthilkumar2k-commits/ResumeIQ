@@ -1,0 +1,10 @@
+{
+  "name": "resumeiq-frontend",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check src/main.js && node --check src/pages/common.js && node --check src/pages/seeker.js && node --check src/pages/builder.js && node --check src/pages/hr.js && node --check src/components/ui.js && node --check src/services/api.js",
+    "test": "node tests/render.test.mjs"
+  }
+}

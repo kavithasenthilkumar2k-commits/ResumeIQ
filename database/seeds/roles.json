@@ -1,0 +1,842 @@
+[
+  {
+    "id": 10000,
+    "title": "Python Developer",
+    "domain": "Software / IT",
+    "skills": "Python,SQL,REST API,Git,FastAPI,PostgreSQL,Docker,unit testing,CI/CD,AWS",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10001,
+    "title": "Java Developer",
+    "domain": "Software / IT",
+    "skills": "Java,Spring Boot,REST API,SQL,Git,Maven,JUnit,Hibernate,Docker",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10002,
+    "title": ".NET Developer",
+    "domain": "Software / IT",
+    "skills": "C#,.NET,ASP.NET,SQL Server,REST API,Git,Azure,Entity Framework",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10003,
+    "title": "Frontend Developer",
+    "domain": "Software / IT",
+    "skills": "HTML,CSS,JavaScript,TypeScript,React,Angular,Git,accessibility,REST API",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10004,
+    "title": "Backend Developer",
+    "domain": "Software / IT",
+    "skills": "REST API,SQL,Git,authentication,Python,Java,Node.js,testing,Docker",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10005,
+    "title": "Full Stack Developer",
+    "domain": "Software / IT",
+    "skills": "JavaScript,React,Node.js,REST API,SQL,Git,HTML,CSS,Docker",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10006,
+    "title": "Software Test Engineer",
+    "domain": "Software / IT",
+    "skills": "test cases,manual testing,defect tracking,Jira,regression testing,SQL,API testing",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10007,
+    "title": "QA Automation Engineer",
+    "domain": "Software / IT",
+    "skills": "Selenium,Java,Python,API testing,SQL,TestNG,Git,CI/CD",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10008,
+    "title": "DevOps Engineer",
+    "domain": "Software / IT",
+    "skills": "Linux,Docker,Kubernetes,CI/CD,Git,Terraform,AWS,Jenkins,monitoring",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10009,
+    "title": "Cloud Engineer",
+    "domain": "Software / IT",
+    "skills": "AWS,Azure,GCP,networking,Linux,Terraform,Docker,IAM",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10010,
+    "title": "Data Analyst",
+    "domain": "Software / IT",
+    "skills": "Excel,SQL,Python,Power BI,Tableau,statistics,data visualization",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10011,
+    "title": "Data Engineer",
+    "domain": "Software / IT",
+    "skills": "Python,SQL,ETL,Spark,Airflow,data warehouse,AWS,Git",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10012,
+    "title": "Data Scientist",
+    "domain": "Software / IT",
+    "skills": "Python,statistics,machine learning,Pandas,NumPy,scikit-learn,SQL",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10013,
+    "title": "AI/ML Engineer",
+    "domain": "Software / IT",
+    "skills": "Python,machine learning,deep learning,PyTorch,TensorFlow,MLOps,NLP",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10014,
+    "title": "Cybersecurity Engineer",
+    "domain": "Software / IT",
+    "skills": "networking,security monitoring,SIEM,incident response,vulnerability assessment,Linux",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10015,
+    "title": "Database Administrator",
+    "domain": "Software / IT",
+    "skills": "SQL,Oracle,PostgreSQL,backup,recovery,performance tuning,database security",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10016,
+    "title": "Business Analyst (IT)",
+    "domain": "Software / IT",
+    "skills": "requirements,user stories,Agile,process mapping,SQL,Jira,stakeholder management",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10017,
+    "title": "Software Support Engineer",
+    "domain": "Software / IT",
+    "skills": "troubleshooting,SQL,Linux,ticketing,incident management,customer support",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10018,
+    "title": "Mobile App Developer",
+    "domain": "Software / IT",
+    "skills": "Android,Kotlin,Swift,iOS,Flutter,REST API,Git",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10019,
+    "title": "Site Reliability Engineer",
+    "domain": "Software / IT",
+    "skills": "Linux,monitoring,Kubernetes,Docker,incident response,SLO,automation,Git",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10020,
+    "title": "Mechanical Engineer",
+    "domain": "Engineering / Manufacturing",
+    "skills": "AutoCAD,SolidWorks,mechanical design,GD&T,manufacturing",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10021,
+    "title": "Civil Engineer",
+    "domain": "Engineering / Manufacturing",
+    "skills": "AutoCAD,quantity surveying,site supervision,construction,quality control",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10022,
+    "title": "Electrical Engineer",
+    "domain": "Engineering / Manufacturing",
+    "skills": "electrical design,PLC,circuit analysis,AutoCAD,safety",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10023,
+    "title": "Electronics Engineer",
+    "domain": "Engineering / Manufacturing",
+    "skills": "PCB,embedded systems,circuit design,testing,microcontroller",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10024,
+    "title": "Production Engineer",
+    "domain": "Engineering / Manufacturing",
+    "skills": "production planning,Lean,Six Sigma,quality control,manufacturing",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10025,
+    "title": "Quality Engineer",
+    "domain": "Engineering / Manufacturing",
+    "skills": "quality control,ISO 9001,root cause analysis,inspection,SPC",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10026,
+    "title": "Maintenance Engineer",
+    "domain": "Engineering / Manufacturing",
+    "skills": "preventive maintenance,troubleshooting,CMMS,safety,equipment",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10027,
+    "title": "Process Engineer",
+    "domain": "Engineering / Manufacturing",
+    "skills": "process improvement,process design,Lean,root cause analysis,data analysis",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10028,
+    "title": "Industrial Engineer",
+    "domain": "Engineering / Manufacturing",
+    "skills": "work study,Lean,operations research,process improvement,Excel",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10029,
+    "title": "Project Engineer",
+    "domain": "Engineering / Manufacturing",
+    "skills": "project planning,coordination,cost control,AutoCAD,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10030,
+    "title": "Accountant",
+    "domain": "Finance & Accounting",
+    "skills": "Tally,accounting,Excel,GST,reconciliation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10031,
+    "title": "Financial Analyst",
+    "domain": "Finance & Accounting",
+    "skills": "financial modelling,Excel,forecasting,financial statements,analysis",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10032,
+    "title": "Auditor",
+    "domain": "Finance & Accounting",
+    "skills": "audit,internal controls,accounting,Excel,risk assessment",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10033,
+    "title": "Tax Associate",
+    "domain": "Finance & Accounting",
+    "skills": "taxation,GST,TDS,income tax,compliance",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10034,
+    "title": "Accounts Payable Executive",
+    "domain": "Finance & Accounting",
+    "skills": "accounts payable,invoices,reconciliation,ERP,Excel",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10035,
+    "title": "Accounts Receivable Executive",
+    "domain": "Finance & Accounting",
+    "skills": "accounts receivable,billing,collections,ERP,Excel",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10036,
+    "title": "Cost Accountant",
+    "domain": "Finance & Accounting",
+    "skills": "costing,budgeting,variance analysis,Excel,accounting",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10037,
+    "title": "Treasury Analyst",
+    "domain": "Finance & Accounting",
+    "skills": "cash flow,treasury,bank reconciliation,forecasting,Excel",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10038,
+    "title": "Management Accountant",
+    "domain": "Finance & Accounting",
+    "skills": "budgeting,reporting,variance analysis,financial statements,Excel",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10039,
+    "title": "Payroll Executive",
+    "domain": "Finance & Accounting",
+    "skills": "payroll,PF,ESI,TDS,Excel",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10040,
+    "title": "Banking Associate",
+    "domain": "Banking & Insurance",
+    "skills": "banking,customer service,KYC,documentation,compliance",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10041,
+    "title": "Relationship Manager",
+    "domain": "Banking & Insurance",
+    "skills": "relationship management,sales,banking,customer service,CRM",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10042,
+    "title": "Credit Analyst",
+    "domain": "Banking & Insurance",
+    "skills": "credit analysis,financial statements,risk assessment,Excel,underwriting",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10043,
+    "title": "Loan Officer",
+    "domain": "Banking & Insurance",
+    "skills": "loan processing,documentation,KYC,customer service,credit assessment",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10044,
+    "title": "Risk Analyst",
+    "domain": "Banking & Insurance",
+    "skills": "risk assessment,Excel,regulatory compliance,data analysis,reporting",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10045,
+    "title": "Insurance Advisor",
+    "domain": "Banking & Insurance",
+    "skills": "insurance,customer service,sales,policy documentation,CRM",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10046,
+    "title": "Claims Executive",
+    "domain": "Banking & Insurance",
+    "skills": "claims processing,insurance,documentation,customer service,assessment",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10047,
+    "title": "Underwriter",
+    "domain": "Banking & Insurance",
+    "skills": "underwriting,risk assessment,insurance,policy analysis,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10048,
+    "title": "Investment Operations Associate",
+    "domain": "Banking & Insurance",
+    "skills": "trade processing,reconciliation,Excel,financial markets,reporting",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10049,
+    "title": "Compliance Associate",
+    "domain": "Banking & Insurance",
+    "skills": "KYC,AML,compliance,documentation,reporting",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10050,
+    "title": "Sales Executive",
+    "domain": "Sales & Marketing",
+    "skills": "sales,lead generation,CRM,negotiation,communication",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10051,
+    "title": "Business Development Executive",
+    "domain": "Sales & Marketing",
+    "skills": "business development,lead generation,prospecting,CRM,negotiation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10052,
+    "title": "Digital Marketing Executive",
+    "domain": "Sales & Marketing",
+    "skills": "SEO,SEM,Google Ads,analytics,content marketing",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10053,
+    "title": "Social Media Manager",
+    "domain": "Sales & Marketing",
+    "skills": "social media,content strategy,analytics,copywriting,campaign management",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10054,
+    "title": "Brand Executive",
+    "domain": "Sales & Marketing",
+    "skills": "brand management,market research,campaigns,communication,analytics",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10055,
+    "title": "Marketing Analyst",
+    "domain": "Sales & Marketing",
+    "skills": "market research,Excel,analytics,reporting,segmentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10056,
+    "title": "Content Marketer",
+    "domain": "Sales & Marketing",
+    "skills": "content writing,SEO,copywriting,content strategy,analytics",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10057,
+    "title": "Performance Marketer",
+    "domain": "Sales & Marketing",
+    "skills": "Google Ads,Meta Ads,analytics,conversion tracking,optimization",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10058,
+    "title": "Account Manager",
+    "domain": "Sales & Marketing",
+    "skills": "client management,CRM,negotiation,reporting,communication",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10059,
+    "title": "Retail Sales Associate",
+    "domain": "Sales & Marketing",
+    "skills": "retail,sales,customer service,inventory,communication",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10060,
+    "title": "HR Generalist",
+    "domain": "Human Resources",
+    "skills": "HR operations,employee relations,recruitment,HRIS,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10061,
+    "title": "Talent Acquisition Specialist",
+    "domain": "Human Resources",
+    "skills": "recruitment,sourcing,screening,ATS,communication",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10062,
+    "title": "HR Operations Executive",
+    "domain": "Human Resources",
+    "skills": "HRIS,onboarding,documentation,HR operations,Excel",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10063,
+    "title": "HR Business Partner",
+    "domain": "Human Resources",
+    "skills": "employee relations,HR strategy,performance management,stakeholder management,analytics",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10064,
+    "title": "Learning & Development Executive",
+    "domain": "Human Resources",
+    "skills": "training,learning design,facilitation,LMS,evaluation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10065,
+    "title": "Compensation Analyst",
+    "domain": "Human Resources",
+    "skills": "compensation,benefits,Excel,benchmarking,payroll",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10066,
+    "title": "Employee Relations Executive",
+    "domain": "Human Resources",
+    "skills": "employee relations,grievance handling,communication,HR policies,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10067,
+    "title": "HR Coordinator",
+    "domain": "Human Resources",
+    "skills": "interview scheduling,onboarding,HRIS,documentation,communication",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10068,
+    "title": "Recruitment Coordinator",
+    "domain": "Human Resources",
+    "skills": "recruitment,scheduling,ATS,communication,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10069,
+    "title": "HR Analyst",
+    "domain": "Human Resources",
+    "skills": "HR analytics,Excel,reporting,HRIS,data visualization",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10070,
+    "title": "Interior Designer",
+    "domain": "Design & Creative",
+    "skills": "AutoCAD,SketchUp,space planning,materials,3D rendering",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10071,
+    "title": "Architect",
+    "domain": "Design & Creative",
+    "skills": "AutoCAD,Revit,architectural design,construction drawings,site coordination",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10072,
+    "title": "Graphic Designer",
+    "domain": "Design & Creative",
+    "skills": "Photoshop,Illustrator,typography,branding,layout",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10073,
+    "title": "UI/UX Designer",
+    "domain": "Design & Creative",
+    "skills": "Figma,wireframes,prototyping,user research,usability testing",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10074,
+    "title": "Product Designer",
+    "domain": "Design & Creative",
+    "skills": "Figma,design systems,prototyping,user research,interaction design",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10075,
+    "title": "Video Editor",
+    "domain": "Design & Creative",
+    "skills": "Premiere Pro,After Effects,editing,storytelling,color grading",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10076,
+    "title": "Motion Designer",
+    "domain": "Design & Creative",
+    "skills": "After Effects,animation,storyboarding,typography,Illustrator",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10077,
+    "title": "Copywriter",
+    "domain": "Design & Creative",
+    "skills": "copywriting,content strategy,editing,brand voice,communication",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10078,
+    "title": "3D Visualizer",
+    "domain": "Design & Creative",
+    "skills": "3ds Max,SketchUp,V-Ray,rendering,modeling",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10079,
+    "title": "Fashion Designer",
+    "domain": "Design & Creative",
+    "skills": "fashion design,textiles,pattern making,illustration,trend research",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10080,
+    "title": "Registered Nurse",
+    "domain": "Healthcare",
+    "skills": "nursing,patient care,clinical documentation,infection control,medication administration",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10081,
+    "title": "Medical Laboratory Technician",
+    "domain": "Healthcare",
+    "skills": "laboratory testing,sample collection,quality control,documentation,safety",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10082,
+    "title": "Pharmacist",
+    "domain": "Healthcare",
+    "skills": "pharmacy,dispensing,medication safety,patient counselling,inventory",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10083,
+    "title": "Physiotherapist",
+    "domain": "Healthcare",
+    "skills": "physiotherapy,rehabilitation,patient assessment,exercise therapy,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10084,
+    "title": "Radiology Technician",
+    "domain": "Healthcare",
+    "skills": "radiography,imaging,patient care,radiation safety,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10085,
+    "title": "Healthcare Administrator",
+    "domain": "Healthcare",
+    "skills": "hospital administration,operations,documentation,patient services,reporting",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10086,
+    "title": "Clinical Research Coordinator",
+    "domain": "Healthcare",
+    "skills": "clinical research,GCP,documentation,protocol,data collection",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10087,
+    "title": "Medical Coder",
+    "domain": "Healthcare",
+    "skills": "ICD,CPT,medical terminology,coding,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10088,
+    "title": "Medical Records Executive",
+    "domain": "Healthcare",
+    "skills": "medical records,documentation,health information,confidentiality,data entry",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10089,
+    "title": "Nutritionist",
+    "domain": "Healthcare",
+    "skills": "nutrition,assessment,meal planning,counselling,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10090,
+    "title": "School Teacher",
+    "domain": "Education",
+    "skills": "teaching,lesson planning,classroom management,assessment,communication",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10091,
+    "title": "Lecturer",
+    "domain": "Education",
+    "skills": "teaching,curriculum,research,assessment,communication",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10092,
+    "title": "Tutor",
+    "domain": "Education",
+    "skills": "teaching,subject knowledge,assessment,lesson planning,communication",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10093,
+    "title": "Instructional Designer",
+    "domain": "Education",
+    "skills": "instructional design,learning objectives,storyboarding,LMS,evaluation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10094,
+    "title": "Academic Coordinator",
+    "domain": "Education",
+    "skills": "academic planning,scheduling,documentation,coordination,communication",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10095,
+    "title": "Curriculum Developer",
+    "domain": "Education",
+    "skills": "curriculum development,lesson planning,assessment,content writing,learning outcomes",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10096,
+    "title": "Special Educator",
+    "domain": "Education",
+    "skills": "special education,individualized instruction,assessment,communication,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10097,
+    "title": "Education Counsellor",
+    "domain": "Education",
+    "skills": "counselling,student guidance,communication,documentation,admissions",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10098,
+    "title": "Training Facilitator",
+    "domain": "Education",
+    "skills": "training,facilitation,learning assessment,communication,training materials",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10099,
+    "title": "School Administrator",
+    "domain": "Education",
+    "skills": "school administration,scheduling,documentation,communication,operations",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10100,
+    "title": "Operations Executive",
+    "domain": "Operations & Logistics",
+    "skills": "operations,process improvement,Excel,reporting,coordination",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10101,
+    "title": "Supply Chain Analyst",
+    "domain": "Operations & Logistics",
+    "skills": "supply chain,Excel,forecasting,inventory,data analysis",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10102,
+    "title": "Logistics Coordinator",
+    "domain": "Operations & Logistics",
+    "skills": "logistics,transportation,documentation,coordination,tracking",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10103,
+    "title": "Warehouse Supervisor",
+    "domain": "Operations & Logistics",
+    "skills": "warehouse,inventory,safety,team management,stock control",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10104,
+    "title": "Procurement Executive",
+    "domain": "Operations & Logistics",
+    "skills": "procurement,negotiation,vendor management,ERP,purchase orders",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10105,
+    "title": "Inventory Analyst",
+    "domain": "Operations & Logistics",
+    "skills": "inventory,Excel,stock reconciliation,forecasting,ERP",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10106,
+    "title": "Supply Planner",
+    "domain": "Operations & Logistics",
+    "skills": "supply planning,forecasting,ERP,inventory,Excel",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10107,
+    "title": "Demand Planner",
+    "domain": "Operations & Logistics",
+    "skills": "demand forecasting,Excel,analytics,inventory,S&OP",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10108,
+    "title": "Import Export Executive",
+    "domain": "Operations & Logistics",
+    "skills": "import export,customs,documentation,logistics,shipping",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10109,
+    "title": "Facilities Executive",
+    "domain": "Operations & Logistics",
+    "skills": "facilities management,vendor management,maintenance,safety,coordination",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10110,
+    "title": "Administrative Assistant",
+    "domain": "Administration & Customer Service",
+    "skills": "administration,documentation,MS Office,scheduling,communication",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10111,
+    "title": "Executive Assistant",
+    "domain": "Administration & Customer Service",
+    "skills": "calendar management,travel coordination,documentation,communication,MS Office",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10112,
+    "title": "Office Manager",
+    "domain": "Administration & Customer Service",
+    "skills": "office administration,vendor management,budgeting,coordination,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10113,
+    "title": "Customer Service Associate",
+    "domain": "Administration & Customer Service",
+    "skills": "customer service,communication,CRM,problem solving,ticketing",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10114,
+    "title": "Customer Success Associate",
+    "domain": "Administration & Customer Service",
+    "skills": "customer success,onboarding,CRM,relationship management,reporting",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10115,
+    "title": "Receptionist",
+    "domain": "Administration & Customer Service",
+    "skills": "front desk,communication,scheduling,customer service,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10116,
+    "title": "Data Entry Operator",
+    "domain": "Administration & Customer Service",
+    "skills": "typing,data entry,Excel,accuracy,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10117,
+    "title": "BPO Process Associate",
+    "domain": "Administration & Customer Service",
+    "skills": "customer service,communication,process documentation,Excel,quality",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10118,
+    "title": "Technical Support Associate",
+    "domain": "Administration & Customer Service",
+    "skills": "troubleshooting,ticketing,customer support,communication,documentation",
+    "source": "Predefined role"
+  },
+  {
+    "id": 10119,
+    "title": "Service Desk Coordinator",
+    "domain": "Administration & Customer Service",
+    "skills": "incident management,ticketing,coordination,customer service,reporting",
+    "source": "Predefined role"
+  }
+]
